@@ -1,0 +1,97 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #ffffff;
+    color: #18181b;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img,
+  svg {
+    display: block;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  ::selection {
+    background: #99f6e4;
+    color: #134e4a;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .section-eyebrow {
+    @apply text-sm font-semibold text-teal-700;
+  }
+
+  .surface-card {
+    @apply rounded-lg border border-zinc-200 bg-white p-6 shadow-sm transition duration-300 ease-out sm:p-7;
+  }
+
+  .surface-card:hover {
+    border-color: #99f6e4;
+    box-shadow: 0 22px 60px rgba(24, 24, 27, 0.08);
+    transform: translateY(-3px);
+  }
+
+  .btn {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition duration-200 ease-out;
+  }
+
+  .btn-primary {
+    @apply bg-zinc-950 text-white hover:bg-teal-700;
+  }
+
+  .btn-secondary {
+    @apply border border-zinc-300 bg-white text-zinc-950 hover:border-zinc-950 hover:bg-zinc-50;
+  }
+
+  .skill-pill {
+    @apply rounded-lg border border-zinc-200 bg-zinc-50 px-3 py-2 text-sm font-medium text-zinc-700;
+  }
+
+  .focus-ring {
+    @apply outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white;
+  }
+}
+
+@layer utilities {
+  .reveal {
+    animation: fadeInUp 700ms ease both;
+  }
+
+  .animation-delay-150 {
+    animation-delay: 150ms;
+  }
+}
